@@ -1,12 +1,12 @@
 {
-    "version": "0.3.3",
+    "version": "0.4.0",
     "description": "Extremely fast processor for YAML, JSON, XML, TOML and more",
     "homepage": "https://uq.kaumnen.com",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kaumnen/uq/releases/download/v0.3.3/uq_windows_amd64.zip",
-            "hash": "7acda26e6c0e6ef1eacf128567f91d403fc23b2492ed434be37d33125a8a8c4e"
+            "url": "https://github.com/kaumnen/uq/releases/download/v0.4.0/uq_windows_amd64.zip",
+            "hash": "1f6d28fb100c941e1665e554c2d912c4d8e69cce3168570e7af22aacb9052bda"
         }
     },
     "bin": "uq.exe"
